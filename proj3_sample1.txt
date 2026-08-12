@@ -1,0 +1,390 @@
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 1
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 2
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 0
+Enter quantity: 1
+Invalid choice or quantity.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 2
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 1 
+Enter quantity: 3
+Added.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 2
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 10
+Enter quantity: 4
+Added.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 4
+== CURRENT ORDER #1001 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Espresso                 3      2.50        7.50
+2   Cold Brew                4      3.85       15.40
+----------------------------------------------------
+                     Subtotal:                 22.90
+                          Tax:                  1.37
+                        Total:                 24.27
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 5
+== CURRENT ORDER #1001 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Espresso                 3      2.50        7.50
+2   Cold Brew                4      3.85       15.40
+----------------------------------------------------
+                     Subtotal:                 22.90
+                          Tax:                  1.37
+                        Total:                 24.27
+*** CHECKOUT COMPLETE ***
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 4
+== CURRENT ORDER #1002 ==
+(no items)
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 3
+Nothing to remove.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 1
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 2
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 5
+Enter quantity: 2
+Added.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 4
+== CURRENT ORDER #1002 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Mocha                    2      4.95        9.90
+----------------------------------------------------
+                     Subtotal:                  9.90
+                          Tax:                  0.59
+                        Total:                 10.49
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 3
+== CURRENT ORDER #1002 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Mocha                    2      4.95        9.90
+----------------------------------------------------
+                     Subtotal:                  9.90
+                          Tax:                  0.59
+                        Total:                 10.49
+Remove which line #? -1
+Invalid line number.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 3
+== CURRENT ORDER #1002 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Mocha                    2      4.95        9.90
+----------------------------------------------------
+                     Subtotal:                  9.90
+                          Tax:                  0.59
+                        Total:                 10.49
+Remove which line #? 1
+Removed line 1.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 4
+== CURRENT ORDER #1002 ==
+(no items)
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 2
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 6
+Enter quantity: 1
+Added.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 4
+== CURRENT ORDER #1002 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Flat White               1      4.35        4.35
+----------------------------------------------------
+                     Subtotal:                  4.35
+                          Tax:                  0.26
+                        Total:                  4.61
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 5
+== CURRENT ORDER #1002 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Flat White               1      4.35        4.35
+----------------------------------------------------
+                     Subtotal:                  4.35
+                          Tax:                  0.26
+                        Total:                  4.61
+
+*** CHECKOUT COMPLETE ***
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 4
+== CURRENT ORDER #1003 ==
+(no items)
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 2
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 9
+Enter quantity: 10
+Added.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice:
+    1            Espresso         $2.50
+    2           Americano         $3.10
+    3               Latte         $4.25
+    4          Cappuccino         $4.10
+    5               Mocha         $4.95
+    6          Flat White         $4.35
+    7           Macchiato         $3.25
+    8             Cortado         $3.40
+    9         Iced Coffee         $3.00
+   10           Cold Brew         $3.85
+Enter menu choice: 8
+Enter quantity: 5
+Added.
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 
+== CURRENT ORDER #1003 ==
+#   Item                   Qty      Unit  Line Total
+----------------------------------------------------
+1   Iced Coffee             10      3.00       30.00
+2   Cortado                  5      3.40       17.00
+----------------------------------------------------
+                     Subtotal:                 47.00
+                          Tax:                  2.82
+                        Total:                 49.82
+
+== REGISTER ==
+1) Show menu
+2) Add item
+3) Remove item
+4) View current order
+5) Checkout
+0) Exit
+Choice: 0
